@@ -1,0 +1,51 @@
+{
+ "generated_at": "2026-11-29 13:21:09",
+ "source_root": "D:\\光速\\光速英语12000词单词课+语法价值12w!一步到位 44G大合集",
+ "lessons_total": 212,
+ "lessons_with_frames": 211,
+ "frames_sampled": 3689,
+ "frames_ocr": 3689,
+ "ocr_text_lines": 71742,
+ "sampling": {
+  "interval_seconds": 30,
+  "interval_rule": "30s cap",
+  "max_per_lesson": 120,
+  "dedup": "48x27 gray, mean abs diff < 6 = same slide"
+ },
+ "verification": {
+  "rule": "token casefold-matches a headword in assets/wordlists/*.txt or assets/pdf-derived/all-headwords.txt",
+  "pos_un_glue": "OCR words glued to a POS tag (eveningn) are split before matching",
+  "review_bucket": "entries/video-only-frequent.tsv (audit trail)"
+ },
+ "video_all_filter": {
+  "source": "entries/video-only-frequent.tsv",
+  "rules": [
+   "len>=4 and alphabetic",
+   "not in UI/POS blocklist",
+   "not a pinyin syllable (initials x finals over-generated)",
+   "no ae-prefix / kw / dz phonetic junk",
+   "in wordfreq top-150k English"
+  ],
+  "accepted_review_words": 601,
+  "rejected_review_tokens": 1078
+ },
+ "counts": {
+  "verified_words": 4037,
+  "video_all_words": 4638,
+  "words_in_2plus_lessons": 2087
+ },
+ "stage_word_coverage": {
+  "6000主课": 2186,
+  "双语4000": 1553,
+  "体验": 996,
+  "连锁2000": 839,
+  "难词6k8k": 652,
+  "3000副本": 415,
+  "语法痛点": 185,
+  "语法词法": 185,
+  "6000副本": 147,
+  "难词10k12k": 141,
+  "难词8k10k": 129,
+  "难词10k11k": 39
+ }
+}

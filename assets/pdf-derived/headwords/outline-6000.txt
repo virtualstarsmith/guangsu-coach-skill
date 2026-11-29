@@ -1585,7 +1585,6 @@ fantasy
 far
 fare
 farewell
-int.
 farm
 farmer
 farther

@@ -130,8 +130,9 @@
 **example → exemplify → sample；exam → examine**
 - 1881 example n.例子 → exemplify v.举例证明 → sample n.样品（双语论：试品/样品）→ exam 考试 → examine v.检查（双语论：检验）
 
-**amaze → amazing → gaze**
-- amaze vt.使惊奇（双语论：amazed ~ ei ma za de 诶嘛咋的）→ amazing a.惊人的 → gaze v.凝视
+**amaze → amazing → gaze / amuse**
+- amaze vt.使惊奇、使惊愕（双语论：amazed ~ ei ma za de 诶嘛咋的）→ amazing a.惊奇；惊叹 → gaze v./n.凝视、注视
+- 同组：amuse vt.向...提供娱乐、使...消遣；引人发笑（思维导图与 amaze 同属"词分组"）
 
 **gather → together → altogether → get-together**
 - gather 聚集 → together 一起 → altogether 总共 → get-together n.聚会（双语论：tuan ju 团聚）
@@ -164,3 +165,4 @@
 1. 这里的链是"现成链"——目标词命中链中词时直接复用，按目标词所在位置截取子链讲解
 2. 解读保持"一两句点破"风格；面向用户输出时可浓缩，但不要丢失语义逻辑
 3. 未收录的词按 liansuo-fa.md 四操作现场建链，建完可考虑补进本文件（保持分节结构）
+4. 若干解读（battle 的 t 双写、barrier/barrel 的 r 双写、bandage=band+large、floor 比 roof 低等）与 [liansuo-fa.md](liansuo-fa.md) 的规则示例重复维护；breadth 的 bread- 注同时收录于 [shuangyu-lun.md](shuangyu-lun.md)。修改措辞时三处同步，以 liansuo-fa.md / shuangyu-lun.md 的规则表述为准

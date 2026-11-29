@@ -1,10 +1,11 @@
 {
-  "schema_version": 1,
-  "generated_at": "2026-11-15T08:13:38.663438+00:00",
+  "schema_version": 2,
+  "generated_at": "2026-11-29T00:21:18.010245+00:00",
   "extractor": {
     "pdf_library": "PyMuPDF/fitz",
-    "scope": "deduplicated local PDFs; English headword candidates only",
-    "stores_definitions_ipa_mnemonics_or_prose": false
+    "scope": "deduplicated local PDFs; structured wordlist PDFs yield English headwords plus verbatim word entries (word/IPA/POS/definition); method/grammar PDFs are only indexed as English token lists, never as copied prose",
+    "stores_entry_definitions_for_structured_wordlists": true,
+    "stores_method_prose": false
   },
   "source_root": "D:\\光速\\光速英语12000词单词课+语法价值12w!一步到位 44G大合集",
   "scan": {
@@ -13,11 +14,13 @@
     "duplicate_copies": 24
   },
   "totals": {
-    "headword_records": 18863,
-    "unique_headword_instances_across_sources": 18814,
-    "unique_normalized_headwords": 6511,
-    "new_vs_canonical_wordlists": 516,
-    "indexed_english_token_files": 8
+    "headword_records": 18859,
+    "unique_headword_instances_across_sources": 18813,
+    "unique_normalized_headwords": 6510,
+    "new_vs_canonical_wordlists": 2,
+    "indexed_english_token_files": 8,
+    "entry_records": 18859,
+    "entry_unique_words": 18814
   },
   "sources": [
     {
@@ -29,10 +32,15 @@
       "copies": 3,
       "headword_records": 81,
       "unique_headwords": 77,
-      "headwords_in_canonical_wordlists": 76,
-      "headwords_new_vs_canonical": 1,
+      "headwords_in_canonical_wordlists": 77,
+      "headwords_new_vs_canonical": 0,
       "indexed_english_tokens": 145,
-      "definition_or_prose_stored": false
+      "definition_or_prose_stored": true,
+      "entry_records": 83,
+      "entry_unique_words": 79,
+      "entry_empty_definitions": 0,
+      "layout_row_estimate": 18,
+      "entries_file": "entries/stage2-mindmap.tsv"
     },
     {
       "source_id": "outline-6000",
@@ -41,12 +49,17 @@
       "sha256": "07f4c6816f157dcc2391aa1a9b9f1d461c952b7645006170c76a25e8f06368d0",
       "pages": 43,
       "copies": 9,
-      "headword_records": 5246,
-      "unique_headwords": 5240,
-      "headwords_in_canonical_wordlists": 5134,
-      "headwords_new_vs_canonical": 106,
+      "headword_records": 5242,
+      "unique_headwords": 5239,
+      "headwords_in_canonical_wordlists": 5239,
+      "headwords_new_vs_canonical": 0,
       "indexed_english_tokens": 5415,
-      "definition_or_prose_stored": false
+      "definition_or_prose_stored": true,
+      "entry_records": 5242,
+      "entry_unique_words": 5239,
+      "entry_empty_definitions": 0,
+      "layout_row_estimate": 4775,
+      "entries_file": "entries/outline-6000.tsv"
     },
     {
       "source_id": "cet4-source",
@@ -57,10 +70,15 @@
       "copies": 5,
       "headword_records": 4342,
       "unique_headwords": 4334,
-      "headwords_in_canonical_wordlists": 3960,
-      "headwords_new_vs_canonical": 374,
+      "headwords_in_canonical_wordlists": 4334,
+      "headwords_new_vs_canonical": 0,
       "indexed_english_tokens": 6672,
-      "definition_or_prose_stored": false
+      "definition_or_prose_stored": true,
+      "entry_records": 4342,
+      "entry_unique_words": 4334,
+      "entry_empty_definitions": 0,
+      "layout_row_estimate": 4581,
+      "entries_file": "entries/cet4-source.tsv"
     },
     {
       "source_id": "kaoyan-5500-source",
@@ -71,10 +89,15 @@
       "copies": 5,
       "headword_records": 5352,
       "unique_headwords": 5346,
-      "headwords_in_canonical_wordlists": 5242,
-      "headwords_new_vs_canonical": 104,
+      "headwords_in_canonical_wordlists": 5346,
+      "headwords_new_vs_canonical": 0,
       "indexed_english_tokens": 7965,
-      "definition_or_prose_stored": false
+      "definition_or_prose_stored": true,
+      "entry_records": 5352,
+      "entry_unique_words": 5346,
+      "entry_empty_definitions": 0,
+      "layout_row_estimate": 5352,
+      "entries_file": "entries/kaoyan-5500-source.tsv"
     },
     {
       "source_id": "gaokao-3500-source",
@@ -85,10 +108,15 @@
       "copies": 5,
       "headword_records": 3842,
       "unique_headwords": 3817,
-      "headwords_in_canonical_wordlists": 3625,
-      "headwords_new_vs_canonical": 192,
+      "headwords_in_canonical_wordlists": 3815,
+      "headwords_new_vs_canonical": 2,
       "indexed_english_tokens": 4730,
-      "definition_or_prose_stored": false
+      "definition_or_prose_stored": true,
+      "entry_records": 3840,
+      "entry_unique_words": 3816,
+      "entry_empty_definitions": 1,
+      "layout_row_estimate": 3828,
+      "entries_file": "entries/gaokao-3500-source.tsv"
     },
     {
       "source_id": "method-declaration",
@@ -135,6 +163,7 @@
   ],
   "files": {
     "source_headwords": "headwords/{source_id}.txt",
+    "word_entries": "entries/{source_id}.tsv",
     "english_token_indexes": "tokens/{source_id}.txt",
     "all_headwords": "all-headwords.txt",
     "word_index": "word-index.tsv",

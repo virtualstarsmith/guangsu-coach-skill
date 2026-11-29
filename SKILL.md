@@ -1,4 +1,4 @@
-﻿---
+---
 name: guangsu-coach-skill
 description: 光速英语记单词与语法教练（源自《光速单词》课程方法：双语论+连锁法）。当用户要背/记/学英语单词、问某个单词怎么记、要按考纲词表（高考3500/四级/考研5500/大纲6000）系统过词、提出英语语法问题、要求拆解长难句、要测验复习或考前冲刺、或提到"光速单词/光速英语/连锁法/双语论"时使用。不用于与英语学习无关的翻译写作或其他语言请求。
 ---
@@ -45,9 +45,9 @@ description: 光速英语记单词与语法教练（源自《光速单词》课�
 | 阶段一 | 0→2000 | `assets/wordlists/gaokao-3500.txt` 前 2000 个大小写不敏感的唯一词头 |
 | 阶段二 | 2000→4000 | `assets/wordlists/cet4-4000.txt` 跳过已学词头，取 2000 个新词 |
 | 阶段三 | 4000→6000 | 依次读高考、考研、大纲表，跳过已学词头，补足 2000 个新词 |
-| 难词一/二/三 | 6000→12000 | 优先用用户词表；可用 [assets/pdf-derived/all-headwords.txt](assets/pdf-derived/all-headwords.txt) 作为已导入 PDF 词源 |
+| 难词一/二/三 | 6000→12000 | 优先用用户词表；可用 [assets/pdf-derived/all-headwords.txt](assets/pdf-derived/all-headwords.txt) 作为已导入 PDF 词源，或 [assets/video-derived/headwords/video-all.txt](assets/video-derived/headwords/video-all.txt)（课程视频画面出现过的 4638 词，含 [video-taught.txt](assets/video-derived/headwords/video-taught.txt) 中命中考纲的 4037 词子集） |
 
-CET 表已按 `assets/wordlists/cet4-4000.repair-report.md` 交叉修复。修改词表后运行 `python tools/validate_wordlists.py --curriculum`。
+CET 表已按 `assets/wordlists/cet4-4000.repair-report.md` 交叉修复，且四份词表已用本地 PDF 词条库补全（PDF 有而词表无的词按 PDF 原释义追加在表尾）。修改词表后运行 `python tools/validate_wordlists.py --curriculum --pdf-complete`；本地 PDF 更新后重建数据：`python tools/import_local_pdfs.py "<合集目录>" && python tools/reconcile_wordlists.py`。
 
 ### 每课流程
 
@@ -96,18 +96,28 @@ CET 表已按 `assets/wordlists/cet4-4000.repair-report.md` 交叉修复。修�
 | 文件 | 内容 | 何时读 |
 |---|---|---|
 | [references/liansuo-fa.md](references/liansuo-fa.md) | 连锁法四操作、元音自由表、建链流程 | 建任何词链之前 |
-| [references/shuangyu-lun.md](references/shuangyu-lun.md) | 双语论规则、拼音对应例词、使用边界 | 给单词找中文对应时 |
+| [references/shuangyu-lun.md](references/shuangyu-lun.md) | 双语论课程原述、规则、拼音对应例词、使用边界 | 给单词找中文对应时 |
 | [references/chains.md](references/chains.md) | 课程例词链与解读 | 优先复用现成链 |
 | [references/yufa.md](references/yufa.md) | 语法框架、长难句五步法 | 语法或长难句模式 |
-| `assets/wordlists/*.txt` | 高考/四级/考研/大纲词表 | 课程、测验、冲刺选词 |
-| `assets/wordlists/cet4-4000.repair-report.md` | CET 表修复边界与剔除词 | 需要解释 CET 词表来源时 |
-| `assets/pdf-derived/README.md` | 32 个本地 PDF 去重后的词头索引、来源与边界 | 难词拓展、排查词源或确认 PDF 是否入库时 |
+| `assets/wordlists/*.txt` | 高考/四级/考研/大纲词表（已按 PDF 补全） | 课程、测验、冲刺选词 |
+| `assets/wordlists/cet4-4000.repair-report.md` | CET 表修复、PDF 补全过程与边界 | 需要解释词表来源时 |
+| `assets/pdf-derived/README.md` | 8 个唯一 PDF 的词头索引、逐字词条库与解析边界 | 难词拓展、排查词源或确认 PDF 是否入库时 |
 | `assets/pdf-derived/all-headwords.txt` | 结构化 PDF 词头去重池 | 难词一/二/三选词 |
-| `tools/import_local_pdfs.py` | 从本地 PDF 目录重建词头索引 | 用户新增/更新本地 PDF 并要求导入时 |
-| `tools/validate_wordlists.py` | 词表与前三阶段校验 | 修改词表或排查课程进度时 |
+| `assets/pdf-derived/entries/*.tsv` | 考纲 PDF 与阶段二导图的逐字词条（词/音标/词性/释义/页码） | 需要 PDF 原版释义或核对词表时 |
+| `assets/pdf-derived/reconcile-log.tsv` | 词表补入行台账（词表/词/来源/释义） | 排查补入行来源或释义漂移时 |
+| `assets/video-derived/README.md` | 课程视频画面抽词的方法、统计与边界 | 需要了解视频词来源或覆盖时 |
+| `assets/video-derived/headwords/video-all.txt` | 视频画面出现过的全部真实英语单词（4638 词） | 难词拓展、判断课程是否出现过某词 |
+| `assets/video-derived/headwords/video-taught.txt` | 上表的考纲词子集（4037 词，最可靠） | 优先按考纲选词时 |
+| `assets/video-derived/entries/video-occurrence.tsv` | 核实词 → 出现课数/帧数/阶段/命中词表/课程编号 | 定位某词在哪堂课讲过 |
+| `assets/video-derived/entries/lesson-words.tsv` | 每堂课讲到的词（课程编号/阶段/代表文件） | 按课复习或按课选词 |
+| `assets/video-derived/entries/video-only-frequent.tsv` | 未命中词表的高频词及过滤记录 | 排查 OCR 噪声或扩充词表候选 |
+| `tools/import_local_pdfs.py` | 从本地 PDF 目录重建词头与词条库 | 用户新增/更新本地 PDF 并要求导入时 |
+| `tools/reconcile_wordlists.py` | 把 PDF 词条库缺失词补进四份词表，并自愈台账记录的旧行 | 运行导入后同步词表 |
+| `tools/validate_wordlists.py` | 词表、前三阶段、PDF 完整性与补入行释义校验 | 修改词表或排查课程进度时 |
+| `tools/wordlist_common.py` | 词表工具共享 helper（词条读取、词头清洗） | 无需直接运行 |
 
 ## 方法出处
 
-课程资料：《彻底根治单词难题——光速单词》（方法宣言）、《畅读导学课》（连锁法）、《阶段二4000思维导图》（双语论与分组）、《英语语法资料（汇总）》（语法框架）。课程主张一生考纲 6000 词；本 skill 把难词阶段扩展到 12000，但只有前三阶段有本地确定性词表。
+课程资料：《彻底根治单词难题——光速单词》（方法宣言）、《畅读导学课》（连锁法）、《阶段二4000思维导图》（双语论与分组）、《英语语法资料（汇总）》（语法框架），以及课程视频本身（212 堂去重课次的画面 OCR 抽词，见 `assets/video-derived/README.md`）。课程主张一生考纲 6000 词；本 skill 把难词阶段扩展到 12000，但只有前三阶段有本地确定性词表。
 
 

@@ -1,4 +1,4 @@
-﻿# guangsu-coach-skill
+# guangsu-coach-skill
 
 光速英语记单词与语法教练：一个可用于支持 Skill 的教学规则包，整理《光速单词》中的“双语论”和“连锁法”，用于互动记单词、课程化过词表、语法讲解、长难句拆解、复习测验和考前冲刺。
 
@@ -14,12 +14,15 @@
 ## 目录结构
 
 ```text
-SKILL.md                         # Skill 主规则与模式路由
-references/                      # 双语论、连锁法、现成词链、语法资料
-assets/wordlists/                # 高考 3500 / CET4 / 考研 5500 / 大纲 6000 词表
-assets/pdf-derived/              # 本地 PDF 派生词头索引与来源说明
-tools/validate_wordlists.py      # 词表与课程阶段校验
-tools/import_local_pdfs.py       # 从本地 PDF 目录重建词头索引
+SKILL.md                          # Skill 主规则与模式路由
+references/                       # 双语论、连锁法、现成词链、语法资料
+assets/wordlists/                 # 高考 3500 / CET4 / 考研 5500 / 大纲 6000 词表
+assets/pdf-derived/               # 本地 PDF 派生词头、逐字词条库与来源说明
+assets/wordlists/cet4-4000.repair-report.md  # 词表修复与补全过程记录
+tools/import_local_pdfs.py        # 从本地 PDF 目录重建词头与词条库
+tools/reconcile_wordlists.py      # 把 PDF 词条库缺失词补进词表并自愈既有补入行
+tools/validate_wordlists.py       # 词表、课程阶段与 PDF 完整性校验
+tools/wordlist_common.py          # 词表工具共享 helper
 ```
 
 ## 使用
@@ -32,18 +35,19 @@ tools/import_local_pdfs.py       # 从本地 PDF 目录重建词头索引
 - “拆解这个长难句”
 - “考考我 / 复习 / 明天考试，快过一遍”
 
-## 常用校验命令
+## 常用校验与维护命令
 
 修改 `assets/wordlists/` 后运行：
 
 ```powershell
-python tools/validate_wordlists.py --curriculum
+python tools/validate_wordlists.py --curriculum --pdf-complete
 ```
 
-导入或更新本地 PDF 词头后按需重建索引：
+导入或更新本地 PDF 词条库并同步词表（`<合集目录>` 换成本地光速英语资料根目录）：
 
 ```powershell
-python tools/import_local_pdfs.py --help
+python tools/import_local_pdfs.py "<合集目录>"
+python tools/reconcile_wordlists.py
 ```
 
 ## 方法边界

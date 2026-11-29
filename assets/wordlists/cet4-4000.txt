@@ -3998,3 +3998,461 @@ width	n.宽度;宽阔,广阔
 wife	n. 妻子；n.妻子，夫人，太太
 wild	a. 未开发的，荒凉的；野生的，野的；a.野性的,野生的;野蛮的;狂热的;荒芜的
 will	n. 意志, 遗嘱 will (would) [wɪl] modal v. 将,会(表示将来)；愿意，要；aux./v. 将；会；愿意n.意志；决心；愿望
+absolutely	adv.独立地完全地绝对地
+acceleration	n.加速促进加速度
+acceptable	adj.可接受的合意的受欢迎的
+accustom	vt.使...习惯
+achieve	vt.完成实现达到vi. 达到目的
+achievement	n.完成成就成绩达到
+actually	adv.实际上事实上居然竟然(表示惊讶)
+aero	adj.飞机的航空的飞行的
+AI	abbr.人工智能= ( Artificial Intelligence )
+amongst	prep在...之中在...之间(=among)
+ampere	n.安培
+announcer	n.宣告者播音员广播员告知者
+anything	pron.任何事物一切
+Arabian	adj.阿拉伯(人)的n.阿拉伯人
+architecture	n.建筑学建筑式样建筑业建筑物结构[总称] 建筑物建筑风格
+atmospheric	adj.大气的大气层的制造气氛的
+atomic	adj.原子的原子能的
+attentive	adj.注意的留意的有礼貌的
+automobile	n.汽车机动车adj.汽车的
+awfully	adv.令人畏惧的很可怕地非常地极端地
+B.C.	(缩)公元前
+bacteria	n.(复数)细菌badbædadj.坏的恶的严重的令人不满意的有害的有病的n.坏人坏事
+basically	adv.基本上主要地
+beggar	n.乞丐穷人<非正式>人家伙vt.使贫穷使不足使不能
+beginner	n.初学者生手
+behind	adv.在后面落后迟地adj.后面的落后的迟的慢的prep.在...后面落后于掩盖基于支持n.屁股
+berry	n.浆果(如草莓等)
+bike	n.自行车vi.骑自行车
+bitterly	adv.苦苦地悲痛地怨恨地残酷地blackblækadj.黑的暗的穿黑衣服的脏的邪恶的阴沉的机密的n.黑色东西黑色黑人(棋类)黑子v.(使)变黑抹黑
+bough	n.大树枝
+Brazil	n.巴西
+Brazilian	n.巴西人adj.巴西的
+brighten	vt.使发光使快活使变亮使生辉vi.发光发亮
+bristle	n.短而硬的毛鬃毛
+brood	n.窝同窝幼鸟vt.孵(蛋) 沉思
+brute	n.禽兽畜生畜生残忍的人adj.残忍的无理性的粗暴的
+buckle	n.皮带扣vt. & vi.扣住弯曲专心做事屈服adj.带扣弯曲的
+calculation	n.计算计算结果
+calculator	n.计算器计算者
+canon	n.教会法规标准、准则正典正式名单教堂里的教士佳能(财富500强公司之一总部所在地日本主要经营办公设备)
+center	n.中心中间主角中锋重点vi.居中聚焦于... vt.使集中放在中央
+charming	adj迷人的可爱的
+chicken	n.小鸡小鸟鸡肉胆小懦夫adj.懦弱的胆小的
+chief	adj.主要的首席的n.首领
+child	n.小孩儿童儿子产物
+childhood	n.童年幼年早期
+childish	adj.孩子气的幼稚的简单的年老糊涂的
+chill	vt.使变冷使...寒心冷冻使...惊恐使泄气vi. 变冷发抖凝固感到寒冷n. 寒冷寒意失意恐惧adj. 寒冷的冷漠的感冒的扫兴的
+chimney	n.烟囱烟筒玻璃罩
+chin	n.颏下巴vt.做单杠vi.作引体向上聊天
+China	n.中国
+Chinese	adj.中国的n.中国人汉语
+closely	adv.紧密地接近地严密地
+clothing	n.(总称)衣服被褥
+commander	n.司令官指挥员
+commonly	adv.普通地一般地通常地
+completely	adv.十分完全地全然
+consciousness	n.意识觉悟知觉自觉
+cushion	n.垫子坐垫橡皮软垫缓冲vt.加垫褥放在垫子上保护减缓为...装垫子
+daring	adj.大胆的勇敢的n.冒险精神
+deepen	vt.加深使...加深使...强烈vi.深化加深变浓
+definitely	adv.一定地明确地确切地
+delegation	n.代表团委派
+detection	n.察觉发觉侦察探测
+dishonour	n.不光彩丢脸的人耻辱拒付vt.使丢脸侮辱拒付=dishonor
+disk	n.圆盘唱片磁盘光盘花盘盘形物[计算机] 磁盘vt.用圆盘耙耙地
+displease	vt.使不愉快使生气
+dissatisfy	vi.使不满使不平
+distribution	n.分发分配分布散布
+doubtful	adj.难以预测的怀疑的疑心的不确定的
+doubtless	adv.无疑地很可能确定地adj.无疑的确定的
+dramatization	n.编剧改编成戏剧
+dying	adj.垂死的临终的n.死死亡
+election	n.选举选择权当选
+electronics	n.电子学电子器件
+eleventh	num.第十一(个)
+elimination	n.消灭排除除去消除
+emotional	adj.感情的情绪的
+England	n.英格兰英国
+esp.	adj.(=especial)特别的特殊的尤其adv.(=especially)特别特殊
+etc.	n.附加的人附加物以及其它等等= etcetera
+Europe	n.欧洲
+everything	pron.每件事事事一切
+examination	n.考试检查细查审讯
+exclusively	adv.专门地排他地(独占地专门地仅仅只)
+exhibit	vt.显示(感情或品质) 陈列展览展现提出证据vi.展览n.展览品展览物证
+exhibition	n.展览陈列展示展览会
+Fahrenheit	n.华氏温度计adj.华氏的
+fashion	n.样子方式风尚流行时装vt.形成适合
+fashionable	adj.流行的时髦的
+father-in-law	n.岳父公公
+favourable	adj.有利的有用的良好的赞成的
+fertilize	v.施肥使丰饶
+flavour	n.味味道风味香味vt给...加味
+fortunately	adv.幸运地幸亏
+France	n.法国法兰西frankfræŋkadj.坦白的直率的无误的vt.免费邮寄使自由出入n.免费邮寄
+freely	adv.自由地免费地直率地大量地
+frequently	adv.时常常常经常地频繁地
+friendship	n.友谊友好
+fulfil	vt.履行满足完成实践使应验
+gardener	n.园丁花匠园艺家gasgæsn.煤气气体汽油空话能量vt.使吸入毒气死给...加汽油vi.空谈加汽油
+gaseous	adj.气体的气态的
+generally	adv.一般地通常地
+goodbye	int.再见再会n.说再见
+grammatical	adj.语法上的合乎文法的grandgrændadj.宏伟的重大的豪华的壮丽的主要的n.大钢琴
+grandfather	n.祖父外祖父
+gray	adj.灰色的阴沉的黯淡的n.灰色v.变灰色[Gray] 格雷(男子名)
+greatly	adv.大大地非常很
+grocery	n.食品杂货店
+gunpowder	n.黑色火药有烟火药
+habitual	adj.习惯性的惯常的
+handkerchief	n.手帕方头巾围巾
+harbour	n.海港港口vt.庇护停泊
+hardship	n.艰难困苦
+hare	n.野兔
+hasten	vt.催促赶快急忙vi.赶紧赶快急忙
+hateful	adj.可恨的可恶的
+heating	n.加热供暖暖气装置adj.加热的供暖的动词heat的现在分词
+helpless	adj.无助的无能的无依靠的
+hi	ini.嗨(表示问候等) 引人注意时的喊声打招呼
+hide	vt. & vi.把...藏起来隐瞒遮避鞭打n.兽皮生活富足度
+high	adj.高的高级的轻微变质的高尚的严重的强的adv.高好n.高地天堂高气压高度兴奋
+highly	adv.高度地很非常
+highway	n.公路大路(水陆空)直接航线或路线
+hill	n.小山小堆斜坡山岗丘陵vt.堆起培土
+hillside	n.(小山)山腰山坡
+him	pron.(宾格)他
+himself	pron.他自己他亲自
+hint	n.暗示提示示意建议小部分vt. & vi.暗示示意
+hire	vt.租借雇请出租n.租用雇用租用
+his	pron.他的他的东西
+historical	adj.历史的有关历史的
+history	n.历史个人经历
+hit	vt.打(击) 碰撞偶然发现要求符合vi. 打(击) 袭击达到n. 打(击) 冲撞讽刺成功.一次毒品的剂量点击量
+honesty	n.诚实正直
+honeymoon	n.蜜月vi.度蜜月
+honour	n.光荣尊敬敬意荣誉荣幸头衔vt.尊敬信守承诺方形舞中鞠躬致敬
+honourable	adj.诚实的光荣的荣誉的可敬的体面的=honorable(美)
+humour	n.幽默诙谐幽默感体液vi.纵容迁就=humor(美)
+imprison	vt.关押监禁限制束缚
+indefinite	adj.不明确的模糊的不定的
+indirect	adj.间接的不坦率的迂回的次要的欺骗的
+indoors	adv.在室内在屋里
+inefficient	adj.效率低的无效率的不称职的无能的
+inexpensive	adj.花费不多的廉价的
+injection	n.注射注入注射物数学函数充满
+inquire	vt.打听询问调查vi.询问查究
+inser	t vt.插入嵌入登载n.插入物
+inspection	n.检查审查检阅视察
+instantly	adv.立即即刻
+insufficient	adj.不足的不适当的
+intentional	adj.故意的有意识的策划的企图的
+interaction	n.相互作用相互影响互动交流干扰
+interpretation	n.解释口译翻译演出
+interruption	n.中断打断障碍物
+investigation	n.调查调查研究
+irregular	adj.不规则的不整齐的不合法的n.不合规格之物
+jail	n.监狱监狱拘留所vi.监禁vt.监禁下狱
+jew	n.犹太人
+jewish	adj.犹太人的
+joyful	adj.十分喜悦的快乐的
+kilometer	n.千米公里=kilometre(略作km)
+laboratory	n.实验室研究室实验大楼
+labour	n.劳动工作劳工Labour(英国)工党
+landing	n.上岸登陆着陆楼梯平台动词land的现在分词
+leadership	n.领导领导才干
+lessen	vt.减少减轻缩小变小
+liar	n.说谎的人
+lieutenant	n.陆军中尉副职官员助理人员
+lighten	vt.照亮使明亮点亮变亮减轻
+lightly	adv.轻轻地轻松地轻快地轻蔑地轻率地轻微地
+lime	n.石灰酸橙酸橙树粘鸟胶钙vt.施石灰涂上粘性物质沾上粘鸟胶adj.与石灰或石灰石相关的
+listener	n.听者听众之一
+liter	n.升公升(容量单位) =litre(英)
+live	vi.居住活过着adj.活的生动的精力充沛的直播的
+loft	n.阁楼顶楼
+machine	n.机器机械机械装置机械般工作的人核心vt.以机器制造[计算机] 机器madmædadj.发疯的恼火的狂热的着迷的生气的v.发怒n.发怒
+madam	n.夫人女士太太老鸨
+mainly	adv.主要地大体上
+manly	adj.男子气概的果断的强壮的适于男人的adv.男子般地
+manufacturer	n.制造商制造厂
+Marxism	n.马克思主义
+materialism	n.唯物主义唯物论实利主义
+mathematics	n.数学
+meanwhile	adv.同时当时n.其时其间
+measurable	adj.可测量的
+measurement	n.衡量测量尺寸大小
+mechanically	adv.机械地
+mechanics	n.力学机械学(技术的操作的)过程手法技术性细节
+Mediterranean	n.地中海adj.地中海(的)
+meter	n.计量器计表公尺韵律vt.用表测量[计量记录]
+millimetre	n.毫米=millimeter(美)
+miner	n.矿工
+Mister	n.先生
+momen	t n.片刻瞬间时刻准确时刻非常重要的时机力矩
+murderer	n.杀人犯凶手
+naturally	adv.自然地天然地
+necessarily	adv.必然必定必需地
+needless	adj.不需要的无用的
+neighbour	n.邻居(邻近的东西邻近值) 邻国邻人vt.邻接(相邻接近)
+neighbourhood	n.邻居关系邻近
+newly	adv.新近重新地最近
+normally	adv.通常正常地
+nothing	n.没有东西微不足道的人或事adv.毫不pron.什么也没有
+observer	n.观察员观测者
+obviously	adv.明显地显然地
+occasionally	adv.偶然非经常地
+Oceania	n.大洋洲
+odour	n.气味香气味道=odor(美)
+outskirt	n.外边郊区
+outwards	adv.向外在外外表上往海外=outward
+ownership	n.所有(权) 所有制
+P.M.	n.下午午后abbr.下午(=post meridiem [mə'ridi:əm])
+philosopher	n.哲学家思想家达观者
+philosophy	n.哲学哲理人生观
+photographic	adj.摄影的摄影用的逼真的
+pipeline	n.管道管线
+pluck	vt.采摘拉下猛拉拔n.拉猛拉勇气动物内脏
+Portugal	n.葡萄牙
+Portuguese	n.葡萄牙人葡萄牙语adj.葡萄牙的葡萄牙人的葡萄牙语的
+previously	adv.先前预先仓促地
+primarily	adv.首先主要地
+program	n.节目单大纲程序计划vt.规划拟定计划制作节目
+prohibit	vt.禁止阻止妨碍
+proportional	adj.(成)比例的相称的n. [数] 比例项
+protective	adj.保护的防护的
+psychological	adj.心理的心理学的
+pudding	n.布丁血肠(英)甜食
+purely	adv.纯粹地完全地清洁地贞淑地
+purity	n.纯净纯洁纯度纯正纯粹
+quicken	vt.使加快使...有生气鼓舞使(曲线)更弯使(斜坡)更陡vi. 加快变快苏醒(孕妇) 进入胎动期变明亮变活跃
+quickly	adv.快迅速
+quotation	n.引用引文引语语录引用报价单行情
+radioactivity	n.放射性放射(现象) 辐射
+radish	n.小萝卜
+rapidly	adv.迅速地
+reaction	n.反应反作用反作用力化学反应
+realize	vt.实现认识到了解意识到净得
+recently	adv.最近新近
+reflexion	n.反射映象反映反射波折射考虑想法=reflection
+regularly	adv.有规律地定期地
+relationship	n.关系联系
+relatively	adv.相对地比较地
+reliability	n.可靠性
+repent	vi.悔悟悔改后悔vt.后悔
+researcher	n.调查者探究者研究人员
+reservior	n.水库蓄水池积蓄储藏= reservoir
+resignation	n.放弃辞职辞呈顺从
+respectful	adj.恭敬的尊重的有礼貌的谦恭的
+respectively	adv.各自地分别地
+rider	n.骑马的人乘车的人骑士附件扶手
+robber	n.强盗盗贼
+robbery	n.抢劫劫掠盗取
+Roman	n.古罗马人罗马天主教会罗马文字adj.罗马的罗马帝国的
+rotation	n.旋转转动循环
+roughly	adv.粗糙地粗略地概略地粗鲁地
+rumour	n.谣言谣传传闻低语(美)=rumor vt.传闻谣传
+rusty	adj.生锈的变迟钝的sacksækn.袋麻袋开除劫掠vt.解雇劫掠把...装入袋子
+sadly	adv.悲痛地悲哀地悲惨地悲伤地
+safely	adv.安全地可靠地
+sandy	adj.沙的含沙的沙地的多沙的沙色的不稳固的
+scholarship	n.学业成绩奖学金学问学识
+seaport	n.海港港市
+secondly	adv.第二(点) 其次
+seller	n.卖者售货者行销货畅销品
+seriously	adv.严肃地认真地严重地
+severely	adv.严厉地严格地严重地(艰难地紧凑地纯朴地)
+sharply	adv.锐利地敏锐地严厉地厉害地轮廓清晰、线条分明地
+shield	n.盾盾状物防护物vt.保护遮蔽
+shift	vt.替换转移变声vi.改变定责更衣n.转换交换变化移动接班者
+shilling	n.先令(货币单位)
+shine	vi.照耀发光表现出众闪耀着vt.使发光照射在...上擦亮n.光光泽阳光光辉喜欢
+ship	n.(大)船海船舰船员飞船vt.以船运送乘船运送进水在船上工作vi.上船坐船运送在船上工作
+shirt	n.(男式)衬衫
+shiver	vi.颤抖哆嗦vt.颤动(碎裂) n.冷颤(碎块)
+shriek	vi.尖声喊叫n.尖叫声
+similarly	adv.类似地相似地
+slightly	adv.稍微些微地有点苗条地
+slowly	adv.慢慢地
+smoothly	adv.光滑地平滑地平稳地流畅地
+softly	adv.柔软地温柔地柔和地静静地
+solely	adv.单独地独自地唯一地
+something	pron.某事某物有价值或重要的人或物adv.稍微有点非常
+sophisticated	adj.老于世故的高级的诡辩的精密的老练的尖端的
+Soviet	n.苏维埃adj.苏维埃的苏联的
+spaceship	n.航天飞船
+specially	adv.专门地特别地
+springtime	n.春季春天青春期初期
+steadily	adv.稳定地不变地稳固地坚定地
+stiffen	vt.使硬使僵硬变为浓粘
+stony	adj.多石的石头的石质的冷酷的铁石心肠的<古>石造的
+stormy	adj.有暴风雨的激烈的粗暴的
+strictly	adv.严格地严谨地
+strongly	adv.强壮地强烈地强有力地坚固地坚强地激烈地
+structural	adj.结构的构造的建筑的建筑用的
+successfully	advS.成功地
+suddenly	adv.突然地
+sufficiently	adv.足够地充分地
+sulphur	n.硫(磺) 硫黄
+sunshine	n.(直射)日光阳光
+surely	adv.确实稳当地安全地
+surprising	adj.惊人的出人意外的令人惊讶的动词surprise的现在分词
+surprisingly	adv.惊人地(意外地)
+sympathize	vi.同情同感共鸣
+systematic(al)	adj.有系统的有条理的有计划的分类的体系的
+teaching	n.教学教义讲授教导adj.教学的动词teach的现在分词
+tenth	num.第十十分之一n.第十十分之一
+theatre	n.戏院戏剧教室=theater
+thick	adj.厚的粗的密的浓adv.厚浓密n.密集处最厚处
+thickness	n.厚(度) 密(度) 一层含混不清
+thief	n.窃贼偷窃犯小偷
+thin	adj.薄的淡的稀的vi.变薄变瘦adv.薄薄地稀疏地
+thing	n.物用品事情况(复)things:所有物财产用品
+think	vt.想想要认为考虑记起n.想
+third	num.第三三分之一adj.第三的三分之一的
+thirdly	adv.第三
+thirst	n.渴口渴渴望vi.(for)渴望渴求
+thirsty	adj.口渴的渴望的
+thirteen	num.十三十三个
+thirty	num.三十三十个thisðisadj.这今pron.这这个adv.这么这样
+throng	n.群人群群众一大群大量vt.挤满群集挤压adj.拥挤的忙的
+towards	prep.向朝关于adj.在即的有希望的= toward
+transformation	n.变化改造转变转型转化
+transformer	n.变压器转换器
+transportation	n.运输运送客运运输系统运输工具traptræpn.陷阱诡计圈套困境双轮轻便马车vt.诱骗设圈套陷入(困境)
+turning	n.旋转回转转向变向转弯处
+turnip	n.萝卜芜菁大头菜<俚>大怀表
+twentieth	num.第二十n.二十分之一adj.第二十的
+tyre	n.轮胎车胎=tire(美) Tyre:提尔(古代腓尼基的有名港口现属黎巴嫩)
+ultimately	adv.最终最后
+undertaking	n.任务事业企业保证许诺
+unjust	adj.非正义的不公平的
+unkind	adj.不仁慈的不和善的无情的不厚道的
+unlucky	adj.不幸的不吉的倒霉的
+unnecessary	adj.不必要的多余的
+unsatisfactory	adj.不能令人满意的
+unstable	adj.不稳固的不稳定的易变的
+unsuitable	adj.不合适的不适宜的
+unusually	adj.不平常地非常异乎寻常地显著地
+upside-down	adj.颠倒的乱七八糟的
+upwards	adv.趋向上升以上往上向上地
+utility	n.效用实用实用品公共设施公用程序adj.多效用的多功能的
+vehicle	n.车辆机动车交通工具手段工具传播媒介
+vex	vt.使烦恼使恼火恼怒
+vibration	n.颤动振动摆动
+victorious	adj.胜利的得胜的
+vine	n.葡萄树攀爬植物藤蔓
+virtually	ad.v实际上事实上几乎
+waggon	n.四轮运货马车敞篷货车=wagon(美)
+wavelength	n.波长波段waxwæksn.蜡蜂蜡(一阵)情绪增大vt. (用蜡)涂得到...(更好的)vi.变大增大
+weaken	vt.削弱弄淡vi.变弱使...弱
+westward	adj.向西的西方的adv.向西n.西方西部
+which	pron.哪一个哪些adj.哪一个哪一些
+whichever	adj.无论哪个无论哪些pron.无论哪个
+while	conj.当...的时候然而虽然尽管n.一会儿一段时间vt.消磨
+whilst	conj. & n.当...的时候可是虽然只要
+whip	vt.鞭笞抽打鞭策快速移动搅拌搅打煽动锁边n. 鞭子鞭打鞭状物蛋奶水果甜点心搅拌器政党的组织秘书
+whirl	vt. & vi.使...旋转急转回旋迅速移动n.回旋旋转繁忙混乱尝试
+whisky	n.威士忌酒=whiskey
+whisper	vt.低声地讲耳语私语vi. 低语低声说窃窃私语飒飒地响n. 低语窃窃私语飒飒的声音流言蜚语踪迹暗示
+whistle	n.口哨汽笛厂笛啸啸声用于召唤或发布命令的哨声吹口哨vi. 吹口哨鸣汽笛呼啸吹口哨召唤vt. 以吹口哨的方式发出吹口哨发出信号或指引...
+white	adj.白色的白种的纯洁的幸运的n.白色白种人
+whitewash	vt.粉刷涂白用白色涂料粉刷掩盖或粉饰n.白色涂料粉饰
+widely	adv.广广泛地adj.广泛的
+widen	vt.加宽使变宽vi.变宽
+willing	adj.愿意的心甘情愿的
+win	vi.获胜赢vt.赢得n.胜利
+wind	n.风气息呼吸v.使气急吹(号角等) vt.绕缠绕vi.卷曲
+window	n.窗子窗户窗口橱窗视窗
+wine	n.葡萄酒果酒酒紫红色vi.喝酒vt.请...喝酒wingwiŋn.翼翅膀翅(组织中的)派别边锋边房vt.给...装上翼飞过空运打伤...的翅膀vi.飞行
+winner	n.获胜者优胜者
+winter	n.冬天冬季adj.冬天的冬季生长的vi.过冬vt.对...进行过冬保护
+wipe	vt.擦抹揩消除拭去用力打n.擦拭用力打
+wire	n.金属线电缆电线电信电报v.发电报装电线(通过电线)接通
+wireless	adj.不用电线的无线的n.无线电收音机v.用无线电发送(通讯)
+wisdom	n.智慧才智明智至理名言聪明
+wise	adj.有智慧的聪明的明智的有见识的n.方式方法vt.引导vi.知道发觉
+wish	vt.祝想要希望n.希望渴望愿望(复数)祝颂命令
+wit	n.智力才智智能机智withwiðprep.和...一起具有用随着包括
+withdraw	vt.收回撤回取回撤退vi.撤退退回走开
+within	prep.在...里面adv.在内n.里面adj.在里面的
+without	prep.无没有不在外面adv.在缺乏的情况下在外面conj.除非n.外面外部
+withstand	vt.抵挡反抗对抗经得起承受
+witness	n.证据目击者证人vt.目击见证出席观察经历vi.为(宗教信仰)做见证证明
+wolf	n.狼残暴的人v.狼吞虎咽
+woman	n.妇女女人女性adj.女人的
+wonder	n.惊异惊奇奇迹惊谔v.惊奇想知道怀疑adj.奇妙的非凡的
+wonderful	adj.惊人的极好的精彩的
+wood	n.树林森林木头木材v.提供、装载(木材) (以树木)覆盖adj.木制的
+wooden	adj.木制的呆板的生硬笨拙的
+wool	n.羊毛毛线绒线毛织品
+woollen	adj.羊毛制的毛线的n.毛织品
+word	n.词单词话消息语言诺言vt.用词语表达
+work	n.工作作品职业vi. 工作创造实现做工作起作用操作正常运转成功产生影响逐渐进行处理vt. 造成产生使运转锻造奋力达到利用
+worker	n.工人工作者人员
+workman	n.工人劳动者工匠技工
+workshop	n.车间工场创作室研讨会讲习班
+world	n.世界世人世间地球领域adj.世界的
+world-wide	adj.遍及全球的世界范围的
+worm	n.虫蠕虫可鄙之人[计]蠕虫病毒螺纹v.蠕动驱虫慢慢探听出
+worry	vt.使烦恼使焦虑撕咬vi.发愁担心n.烦恼担心忧虑
+worse	adj.更坏的更差的adv.更坏以更坏的方式变得更坏n.更坏的事物
+worship	n.礼拜做礼拜崇拜爱慕vt.崇拜爱慕vi.做礼拜
+worst	adj.最坏的最差的最不利的形容词bad或ill的最高级adv.最坏地最差n.最坏的事物vt.打败胜过
+worth	adj.值...的值得的值钱的n.价值财富
+worthless	adj.无价值的无用的可鄙的
+worthwhile	adj.值得花时间(做)的
+worthy	adj.有价值的可尊敬的值得的配得上的n.知名人士杰出人物
+would	aux.v.将愿愿意总是总会可能大概will的过去式
+wound	n.创伤伤口伤vt.使受伤使伤害wrapræpvt.裹包捆覆盖包围n.披肩围巾包装材料
+wreath	n.花环花圈花冠
+wreck	n.失事残骸vt.破坏使遇难使失事遇难
+wrist	n.腕腕关节手腕护腕
+write	vt.书写写vi.写
+writer	n.作者作家文学家
+writing	n.书写写著作写作笔迹作品动词write的现在分词形式
+wrong	adj.错误的有毛病的不正常的adv.错不对n.错误不公正坏事vt.冤枉委屈(某人) 不公正地对待
+X-ray	n.X射线X光X光机X光照片vt.用X射线检查
+yard	n.院子庭院场地码(长度单位)
+yawn	vi.打呵欠n.呵欠
+year	n.年年年年度年龄学年
+yearly	adj.每年的adv.一年一度地每年地
+yell	vi.叫喊n.大喊
+yellow	adj.黄(色)的n.黄(色) 蛋黄黄种人v.(使)变黄
+yes	adv.是是的n.是(表示肯定)
+yesterday	n. & adv.昨天昨日近来
+yet	adv.还已经仍然conj.而然而但是
+yield	vt. & vi.出产屈服投降弯下去凹下去n.产量生产量投资收益
+you	pron.你你们
+young	adj.年轻的没有经验的初期的n.青年人幼崽
+your	pron.你的你们的yours [jɔ:z] pron.你们的(东西)
+yourself	pron.你(们)自己你(们)亲自
+youth	n.青春青年人青年年轻初期
+youthful	adj.年轻的青年的有青春活力的
+zeal	n.热心热情热忱
+zealous	adj.热心的热情的狂热的热衷的
+zebra	n.斑马斑马线
+zero	n.零零点零度最低点完全没有无足轻重的人或物adj.零的无价值的零视度的v. 把...调零瞄准集中注意迫近
+zone	n.地区区域范围地域地带vt.划分成带, 标出或指定成区,用腰带围绕adj.地区性的, 地域上的
+zoo	n.动物园拥挤杂乱的地方
+absent-minded	心不在焉的
+accountant	n.会计师、会计人员
+agreeable	a.符合的;一致的;欣然同意的;令人愉快的
+agricultural	a.农业的
+amazing	a.惊奇;惊叹
+anguish	n.(尤指心灵上的)极度痛苦、烦恼
+armchair	n.扶手椅
+array	n.排列;大量;盛装 v.排列;列阵;装扮
+charter	v.租船;租车;租用飞机 n.宪章;特许状
+disagreement	n.不同意;不一致
+discount	n.折扣;贴现(率) vt.打折扣;不重视
+embark	v.(使)上船、上飞机、上车;着手、从事
+entrepreneur	n.[法]企业家;创办人、主办人
+exemplify	v.举例证明;示范;作...的范例
+get-together	n.聚会
+norm	n.准则,规范,准则,平均数
+normalization	n.(normalisation)正常化,标准化
+presentation	n.演示;出示;提交;授予;展示会、介绍会、发布会

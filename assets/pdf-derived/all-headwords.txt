@@ -1,4 +1,4 @@
-a
+A
 a can opener
 a garbage can
 abandon
@@ -154,7 +154,7 @@ agricultural
 agriculture
 ahead
 AI
-aid
+Aid
 AIDS
 aim
 Air
@@ -170,11 +170,11 @@ alarm
 album
 alcohol
 alcoholic
-alert
+Alert
 algebra
 Alien
 Alike
-Alive
+alive
 all
 allege
 allergic
@@ -182,7 +182,7 @@ alleviate
 alley
 alliance
 allocate
-Allow
+allow
 allowance
 Alloy
 Ally
@@ -193,7 +193,7 @@ alongside
 aloud
 alphabet
 already
-Also
+also
 Alter
 alternate
 alternative
@@ -441,7 +441,7 @@ awkward
 axe
 axis
 B.C.
-Baby
+baby
 bachelor
 back
 backache
@@ -872,7 +872,7 @@ catch
 category
 cater
 cathedral
-catholic
+Catholic
 cattle
 cause
 caution
@@ -1783,7 +1783,7 @@ dwell
 dwelling
 dye
 dying
-dynamic
+Dynamic
 Dynasty
 e-mail
 each
@@ -2983,7 +2983,6 @@ insulate
 insult
 insurance
 insure
-int.
 intact
 integral
 integrate
@@ -3143,7 +3142,7 @@ kind-hearted
 kindergarten
 kindness
 king
-kingdom
+Kingdom
 kiss
 kit
 kitchen
@@ -5001,7 +5000,7 @@ scout
 scramble
 scrap
 scrape
-scratch
+Scratch
 scream
 screen
 screw
@@ -5533,7 +5532,7 @@ strengthen
 strenuous
 stress
 stretch
-strict
+Strict
 strictly
 stride
 strife
