@@ -2,6 +2,8 @@
 
 光速英语记单词与语法教练：一个可用于支持 Skill 的教学规则包，整理《光速单词》中的“双语论”和“连锁法”，用于互动记单词、课程化过词表、语法讲解、长难句拆解、复习测验和考前冲刺。
 
+> 非官方个人学习项目：数据来源、用途限制与版权声明见 [ATTRIBUTION.md](ATTRIBUTION.md)。
+
 ## 功能
 
 - **互动记单词**：根据词形、读音和语义建立可解释词链，并配小测验收。
@@ -18,6 +20,7 @@ SKILL.md                          # Skill 主规则与模式路由
 references/                       # 双语论、连锁法、现成词链、语法资料
 assets/wordlists/                 # 高考 3500 / CET4 / 考研 5500 / 大纲 6000 词表
 assets/pdf-derived/               # 本地 PDF 派生词头、逐字词条库与来源说明
+assets/video-derived/             # 课程视频画面 OCR 抽词（全量 4638 词与逐课索引）
 assets/wordlists/cet4-4000.repair-report.md  # 词表修复与补全过程记录
 tools/import_local_pdfs.py        # 从本地 PDF 目录重建词头与词条库
 tools/reconcile_wordlists.py      # 把 PDF 词条库缺失词补进词表并自愈既有补入行
